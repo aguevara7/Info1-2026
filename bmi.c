@@ -17,6 +17,18 @@ int main(void) {
     printf("18.5 a 24.9 | Normal\n");
     printf("<25 a 29.9 | Sobrepeso\n");
     printf(" >=30 | Obesidad\n");
-
+    
+    if (imc < 18.5) {
+        printf ("Su condicion es: Bajo");
+    }
+    else if (imc <= 24.9 ) {
+        printf ("Su condicion es: Normal");
+    }
+    else if (imc <= 29.9 ) {
+        printf ("Su condicion es: Sobrepeso");
+    }
+    else {
+        printf ("Su condicion es: Obesidad");
+    }
     return 0;
 }
